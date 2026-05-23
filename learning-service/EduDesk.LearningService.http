@@ -1,0 +1,6 @@
+@EduDesk.LearningService_HostAddress = http://localhost:5090
+
+GET {{EduDesk.LearningService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

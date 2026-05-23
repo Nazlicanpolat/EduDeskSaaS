@@ -1,0 +1,6 @@
+@EduDesk.ApiGateway_HostAddress = http://localhost:5167
+
+GET {{EduDesk.ApiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
